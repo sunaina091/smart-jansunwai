@@ -1,0 +1,122 @@
+/* SPLASH SCREEN */
+.splash {
+  height: 100vh;
+  background: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* typing text */
+.typing {
+  font-size: 2rem;
+  border-right: 3px solid white;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* subtitle */
+.subtitle {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* button */
+.enter-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* MAIN PAGE (same as before) */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f3f4f6;
+}
+
+.header {
+  background: #1e3a8a;
+  color: white;
+  padding: 15px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar {
+  background: #2563eb;
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+  background: white;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.blue {
+  background: blue;
+  color: white;
+}
+.green {
+  background: green;
+  color: white;
+}
+.yellow {
+  background: orange;
+  color: white;
+}
+.purple {
+  background: purple;
+  color: white;
+}
+
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
